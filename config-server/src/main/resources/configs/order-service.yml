@@ -1,0 +1,14 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: order-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/ecommerce_order?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true
+
+app:
+  order:
+    tax-rate: 0.18
+    free-shipping-threshold: 500.00
+    shipping-cost: 49.00

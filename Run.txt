@@ -1,0 +1,11 @@
+
+"C:\Users\user1\OneDrive\Desktop\mvn\apache-maven-3.9.9\bin\mvn.cmd"
+java -version
+docker version
+C:\Users\user1\OneDrive\Desktop\ecommerce-platform
+cd C:\Users\user1\OneDrive\Desktop\ecommerce-platform
+docker compose -f docker/docker-compose.yml up -d mysql redis kafka zookeeper zipkin
+docker compose -f docker/docker-compose.yml ps
+"C:\Users\user1\OneDrive\Desktop\mvn\apache-maven-3.9.9\bin\mvn.cmd" clean package -DskipTests
+"C:\Users\user1\OneDrive\Desktop\mvn\apache-maven-3.9.9\bin\mvn.cmd" clean package -Dmaven.test.skip=true
+docker compose -f docker/docker-compose.yml up -d

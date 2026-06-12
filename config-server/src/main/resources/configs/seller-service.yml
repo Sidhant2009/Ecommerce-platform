@@ -1,0 +1,8 @@
+﻿server:
+  port: 8094
+
+spring:
+  application:
+    name: seller-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/ecommerce_seller_service?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true
